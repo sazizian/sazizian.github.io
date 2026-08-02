@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y-Map: A Multi-Encoder Y-Architecture for Predicting Performance-Aware Object-Relational Mappings | Sasan Azizian</title>
+  <meta name="description" content="Selecting high-performance object-relational mappings (ORMs) requires balancing competing objectives, such as insert and query latency and memory usage. In practice, ORM frameworks typically apply fixed heuristics and em">
+
+  <meta name="citation_title" content="Y-Map: A Multi-Encoder Y-Architecture for Predicting Performance-Aware Object-Relational Mappings">
+  <meta name="citation_author" content="Sasan Azizian">
+  <meta name="citation_author" content="Ayoub Hazrati">
+  <meta name="citation_author" content="Artin Azizian">
+  <meta name="citation_author" content="Elham Rastegari">
+  <meta name="citation_publication_date" content="2026/04/12">
+  <meta name="citation_conference_title" content="2026 IEEE/ACM 48th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion ’26)">
+  <meta name="citation_firstpage" content="417">
+  <meta name="citation_lastpage" content="418">
+  <meta name="citation_doi" content="10.1145/3774748.3795662">
+  <meta name="citation_pdf_url" content="https://sazizian.github.io/pdfs/y-map-icse-companion-2026.pdf">
+
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Sasan Azizian</h1>
+      <p>Research Publications</p>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../index.html#publications">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="back" href="../index.html#publications">← Back to all publications</a>
+
+    <article class="paper-detail">
+      <span class="tag">Conference Paper · 2026</span>
+      <h1 class="citation_title">Y-Map: A Multi-Encoder Y-Architecture for Predicting Performance-Aware Object-Relational Mappings</h1>
+
+      <p class="authors"><span class="citation_author">Sasan Azizian</span>, <span class="citation_author">Ayoub Hazrati</span>, <span class="citation_author">Artin Azizian</span>, <span class="citation_author">Elham Rastegari</span></p>
+      <p class="meta">2026 IEEE/ACM 48th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion ’26), pages 417–418</p>
+
+      <div class="buttons">
+        <a class="button primary" href="../pdfs/y-map-icse-companion-2026.pdf">Read PDF</a>
+        <a class="button secondary" href="https://doi.org/10.1145/3774748.3795662">Official DOI</a>
+      </div>
+
+      <h2>Abstract</h2>
+      <p>Selecting high-performance object-relational mappings (ORMs) requires balancing competing objectives, such as insert and query latency and memory usage. In practice, ORM frameworks typically apply fixed heuristics and emit a single schema. At the same time, prior-learning-based approaches often reduce selection to binary Pareto membership classification, thereby limiting fine-grained tradeoff reasoning. We present Y-Map, a neural–symbolic framework that predicts continuous performance metrics for the ORM schema candidates without executing database workloads during inference. Y-Map constructs supervised training data offline via specification-driven schema synthesis and benchmarking, then learns a regression model over fused schema representations that combine interpretable structural descriptors with embeddings from GraphCodeBERT, CodeT5+, and LLaMA. By predicting continuous insert latency, query latency, and memory usage for candidate schemas, Y-Map enables benchmark-free Pareto-style selection, supporting exhaustive scoring in small spaces and budgeted search in larger ones. Across nine benchmark object models, Y-Map improves tradeoff quality and reduces inference cost relative to a representative benchmarking-based baseline, demonstrating the promise of combining symbolic validity guarantees with learned performance prediction for a practical performance-aware schema design.</p>
+
+      <h2>Citation</h2>
+      <p>
+        Sasan Azizian, Ayoub Hazrati, Artin Azizian, Elham Rastegari. (2026).
+        Y-Map: A Multi-Encoder Y-Architecture for Predicting Performance-Aware Object-Relational Mappings.
+        <em>2026 IEEE/ACM 48th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion ’26)</em>, 417–418.
+        https://doi.org/10.1145/3774748.3795662
+      </p>
+    </article>
+  </main>
+
+  <footer>© 2026 Sasan Azizian</footer>
+</body>
+</html>
